@@ -5,7 +5,7 @@ public class Eraser : MonoBehaviour, IWeapon
     [Header("Projectile")]
     public float damage;
     public float lifetime;
-    public GameObject projectile;
+    [SerializeField] private GameObject projectile;
     public float speed;
     [Header("Combat")]
     public float attackCooldown;

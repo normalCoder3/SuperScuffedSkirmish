@@ -3,7 +3,7 @@ using UnityEngine;
 public class Pencil : MonoBehaviour, IWeapon
 {
     [Header("Slash")]
-    public GameObject slash;
+    [SerializeField] private GameObject slash;
     public float damage;
     public float lifetime;
     [Header("Combat")]

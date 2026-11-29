@@ -4,12 +4,12 @@ using UnityEngine.SceneManagement;
 
 public class GameController : MonoBehaviour
 {
-    public GameObject[] enemies;
+    [SerializeField] private GameObject[] enemies;
     private int enemiesDefeated;
-    public int enemiesInWave;
+    [SerializeField] private int enemiesInWave;
     private int enemiesRemaining;
     public TMP_Text enemiesRemainingText;
-    public GameObject indicator;
+    [SerializeField] private GameObject indicator;
     private float lastSpawnTime;
     private float lastScoreTime;
     private GameObject player;
@@ -17,7 +17,7 @@ public class GameController : MonoBehaviour
     public float spawnCooldown;
     private int score;
     public int scoreInterval;
-    public TMP_Text scoreText;
+    [SerializeField] private TMP_Text scoreText;
 
     void Start()
     {

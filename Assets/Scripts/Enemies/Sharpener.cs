@@ -5,14 +5,14 @@ public class Sharpener : MonoBehaviour
 {
     public float attackCooldown;
     private AudioManager audioManager;
-    public ParticleSystem hitEffect;
+    [SerializeField] private ParticleSystem hitEffect;
     private int index;
     private float lastAttackTime;
-    public GameObject projectile;
+    [SerializeField] private GameObject projectile;
     public float projectileDamage;
     public float projectileLifetime;
     public float projectileSpeed;
-    public List<Sprite> sprites;
+    [SerializeField] private List<Sprite> sprites;
     private GameObject target;
 
     void Start()

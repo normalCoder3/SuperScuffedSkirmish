@@ -3,10 +3,10 @@ using UnityEngine;
 
 public class EndScreen : MonoBehaviour
 {
-    public GameObject titleMessage;
-    public string[] messages;
-    public GameObject enemiesDefeatedText;
-    public GameObject scoreText;
+    [SerializeField] private GameObject titleMessage;
+    [SerializeField] private string[] messages;
+    [SerializeField] private GameObject enemiesDefeatedText;
+    [SerializeField] private GameObject scoreText;
 
     void Start()
     {

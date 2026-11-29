@@ -3,7 +3,7 @@ using UnityEngine;
 public class Scribble : MonoBehaviour
 {
     private AudioManager audioManager;
-    public ParticleSystem hitEffect;
+    [SerializeField] private ParticleSystem hitEffect;
 
     void Start()
     {

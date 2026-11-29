@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class Crosshair : MonoBehaviour
 {
-    public Sprite meleeCrosshair;
-    public GameObject player;
-    public Sprite rangedCrosshair;
-    public SpriteRenderer spriteRenderer;
+    [SerializeField] private Sprite meleeCrosshair;
+    private GameObject player;
+    [SerializeField] private Sprite rangedCrosshair;
+    private SpriteRenderer spriteRenderer;
 
     void Start()
     {

@@ -15,21 +15,21 @@ public class PlayerCombat : MonoBehaviour
     private GameObject weapon;
     [Header("Health")]
     public float health;
-    public Sprite healthIconImage;
-    public TMP_Text healthText;
-    public Sprite hurtIconImage;
+    [SerializeField] private Sprite healthIconImage;
+    [SerializeField] private TMP_Text healthText;
+    [SerializeField] private Sprite hurtIconImage;
     private float lastRegenTime;
     private float maxHealth;
     public float regenAmount;
     public float regenCooldown;
     public float regenDowntime;
     [Header("Hits")]
-    public ParticleSystem hitEffect;
+    [SerializeField] private ParticleSystem hitEffect;
     public float invincibilityTime;
     private float lastHitTime;
     public int hitScoreDeduction;
     [Header("Weapons")]
-    public GameObject[] weapons;
+    [SerializeField] private GameObject[] weapons;
 
     void Start()
     {

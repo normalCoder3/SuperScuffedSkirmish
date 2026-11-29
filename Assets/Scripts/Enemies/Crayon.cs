@@ -4,14 +4,14 @@ using UnityEngine;
 public class Crayon : MonoBehaviour
 {
     private AudioManager audioManager;
-    public List<Color> colors;
-    public ParticleSystem hitEffect;
+    [SerializeField] private List<Color> colors;
+    [SerializeField] private ParticleSystem hitEffect;
     private int index;
     private GameObject line;
     public float lineUpdateInterval;
-    public GameObject projectile;
+    [SerializeField] private GameObject projectile;
     public float projectileDamage;
-    public List<Sprite> sprites;
+    [SerializeField] private List<Sprite> sprites;
 
     void Start()
     {
